@@ -4,7 +4,7 @@ There are two ways to create a custom cheat, one using ULTRAKIT and the other us
 1. In a new static class, initialize a new `Cheat` class using `public static Cheat [cheatName] = new Cheat()`.
 2. Create three static methods: one for when the cheat is enabled, one for when the cheat is disabled, and one for every frame the cheat is active.
 3. Assign values to the fields of the `Cheat` class either individually or when initializing the cheat using `new Cheat { [field values] }`.
-Cheats created in this method will automatically track the last enabled instance of the cheat.
+Cheats created using this method will automatically track the last enabled instance of the cheat.
 
 ## 2. Directly inherit ICheat
 1. Create a new public class inheriting ICheat using the convention `[ClassName] : ICheat`.
