@@ -21,3 +21,30 @@ The `Variants` field stores the different weapon variants as prefabs. As long as
 The `Alt Variants` field stores alternate versions of the weapon as toggleable alts, like the Slab revolvers. Otherwise, it follows the same rules as normal variants.
 ### Icons
 The `Icons` field stores the sprites that display in the terminal and in the HUD when the weapon is equipped.
+### Unlocked
+The `Unlocked` field is enabled by default. If disabled, the weapon will not be equipped nor will it appear in the terminal until it has been unlocked using the function `WeaponLoader.SetWeaponUnlock(bundleName, weaponId, unlockState)`.
+
+# Creating a Variant Prefab
+## Setting up the Camera
+To preview how the variant will look in-game, set the Main Camera's position to `0, 0, 0`, change the FOV Axis to vertical, and change the FOV to 90.
+
+Preview the weapon using the 'Game' view.
+## Creating the Prefab
+1. In the Unity Hierarchy, right click and select `Create Empty`. Make sure the object is positioned at `0, 0, 0`. This will serve as the base of the weapon; make sure you give it an appropriate name.
+2. Add your weapon model to the Empty game object and position it until you are satisfied. You can add as many object to the weapon as you wish, as long as they connect back to the root Empty.
+3. Disable any colliders on the model.
+4. When your variant is complete, drag the Empty object into the asset window to create a prefab. Drag this variant into a variant slot on the weapon to add it to your weapon.
+Your variant is now created! Repeat for each variant you make, dropping them into the appropriate slots on the weapon. Additionally, if you want any part of your variant to glow, place a `Glow` script on that part and adjust the values to your preference.
+
+### Adding code to your weapon
+Having a weapon doesn't mean much if it doesn't do anything. To add code to your weapon, you must first write a script in your own addon that will be placed onto the weapon.
+1. Reference Assembly-CSharp.dll in `[Your ULTRAKILL Directory]\ULTRAKILL_Data\Managed` in your project if you haven't already.
+2. Reference Unity .dlls as needed in `[Your Unity Install Directory]\2019.4.XXf1\Editor\Data\Managed` and the subfolder `UnityEngine`.
+3. Create a new class inheriting `Monobehaviour` and write the code your weapon will be using.
+4. Build your addon project and copy the created .dll file into the Assemblies folder you created previously.
+5. At the top of the assembly info, under the 'General' header, uncheck the box 'Validate References' and hit Apply under 'Platform settings' so Unity will load your assembly. If your script is valid, it will appear under `Scripts > [Your Assembly Name]` when you click 'Add Component' on a game object, or when you search for the script's name.
+6. Add your script to the variant prefab! It will work on any object, although placing it directly on the Empty can help with organization.
+Your weapon now has code! As long as both ULTRAKIT and your addon are loaded in UMM, your weapon will run the script when equipped.
+
+## Notes
+Prefabs created in this asset bundle can still be accessed in your own code even if they aren't a weapon loaded through ULTRAKIT. This means you could use it to instantiate persistent objects, projectiles, or anything else!
