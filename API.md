@@ -35,6 +35,24 @@ Returns an AssetBundleRequest for all assets in an asset bundle at path `filePat
 #### `LoadAssetsAsync(string filePath, string[] names)`
 Returns an array of AssetBundleRequests for assets with names `names` in an asset bundle at path `filePath`.
 #### `GetAll<T>(object[] allAssets)`
-Returns all objects in the array `allAssets` whose type match T.
+Returns all objects in the array `allAssets` whose type match `T`.
 ## Reflection Extensions
-####
+#### `GetPrivate<T>(this object obj, string name)
+Extension on all objects. Returns the value of a private field of name `name`.
+#### `SetPrivate(this object obj, string name, object value)`
+Extension on all objects. Sets the value of a private field of name `name` to `value`.
+## DazeExtensions
+#### `GetComponentsInArray<T>(this Component[] source)`
+Extension to Component arrays. Returns all Components of type `T` in the objects of the array.
+#### `GetAllComponentsInArray<T>(this Component[] source)`
+Extension to Component arrays. Returns all Components of type `T` in all objects and children in the array.
+#### `ListChildren(this Component parent)`
+Extension to any Component. Returns all children of the parent transform.
+#### `FindInChildren(this Component parent, string name)`
+Extension to any Component. Returns the last found child with name `name`.
+#### `PrefabFind(string name)`
+Searches through all assets located in 'Resources' folders and returns a prefab of name `name`.
+#### `PrefabFind(this AssetBundle bundle, string bundlename, string name)`
+Extension to AssetBundle. If provided an AssetBundle, loads asset `name` from it. Otherwise, searches for an AssetBundle `bundlename` in `ULTRAKILL_Data\StreamingAssets` and attempts to load an asset `name`. Returns loaded object on success, otherwise returns an empty GameObject.
+#### `LoadFromLoaded(this AssetBundle bundle, string name)`
+Extension to AssetBundle. Returns an asset bundle of name `name` from all currently loaded asset bundles on success, otherwise returns `null`.
