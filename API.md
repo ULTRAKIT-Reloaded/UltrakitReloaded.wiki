@@ -56,3 +56,24 @@ Searches through all assets located in 'Resources' folders and returns a prefab 
 Extension to AssetBundle. If provided an AssetBundle, loads asset `name` from it. Otherwise, searches for an AssetBundle `bundlename` in `ULTRAKILL_Data\StreamingAssets` and attempts to load an asset `name`. Returns loaded object on success, otherwise returns an empty GameObject.
 #### `LoadFromLoaded(this AssetBundle bundle, string name)`
 Extension to AssetBundle. Returns an asset bundle of name `name` from all currently loaded asset bundles on success, otherwise returns `null`.
+## PeterExtensions
+#### `FindIndexOf<T>(this T[] source, T obj)`
+Extension to arrays. Returns the index of the first found object `obj` on success, otherwise returns `0`.
+#### `FindIndexesOf<T>(this T[] source, T obj)`
+Extension to arrays. Returns the indexes of all instances of object `obj` found on success, otherwise returns an empty array.
+#### `GetInternalType(string _input)`
+Returns a type protected internally in Assembly-CSharp.
+## Object Extensions
+### CheatsManager
+#### `PrintCheatIDs(this CheatsManager manager)`
+Extension to CheatsManager singleton. Outputs all registered cheat IDs to the debug console.
+#### `SetCheatState(this CheatsManager manager, string _id, bool _state)`
+Extension to CheatsManager singleton. Sets and updates the active state of cheat `_id`. Returns `true` on a success.
+#### `GetCheatState(this CheatsManager manager, string _id)`
+Extension to CheatsManager singleton. Returns the active state of cheat `_id`.
+### GunSetter
+#### `RefreshWeapons(this GunSetter gs)`
+Extension to GunSetter singleton. Resets weapons while retaining equipped weapon.
+## Object Classes
+### Cheat.cs
+Provides an initializable class for interacting with the ICheat interface to create a custom cheat. Alternatively, a custom class can be made using the ICheat interface directly.
