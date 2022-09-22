@@ -37,7 +37,7 @@ Returns an array of AssetBundleRequests for assets with names `names` in an asse
 #### `GetAll<T>(object[] allAssets)`
 Returns all objects in the array `allAssets` whose type match `T`.
 ## Reflection Extensions
-#### `GetPrivate<T>(this object obj, string name)
+#### `GetPrivate<T>(this object obj, string name)`
 Extension on all objects. Returns the value of a private field of name `name`.
 #### `SetPrivate(this object obj, string name, object value)`
 Extension on all objects. Sets the value of a private field of name `name` to `value`.
