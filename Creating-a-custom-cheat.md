@@ -12,4 +12,4 @@ Cheats created using this method will automatically track the last enabled insta
 3. Set the field values.
 
 # Registering a new cheat
-Register a new cheat using `CheatManager.Instance.RegisterCheat(ICheat cheat, string category)`.
+Register a new cheat using `CheatsManager.Instance.RegisterCheat(ICheat cheat, string category)`.
