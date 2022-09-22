@@ -10,11 +10,31 @@ While this guide will not provide an extensive list of Unity's functions, which 
 * `OnDisable()` is called when the script is disabled or its game object is destroyed.
 # Weapon Loader
 The Weapon loader is located under the namespace `ULTRAKIT.Loader`. It provides the means to register and modify weapons.
-### `LoadWeapons(AssetBundle bundle)`
+#### `LoadWeapons(AssetBundle bundle)`
 This method loads all Weapon objects contained inside the provided AssetBundle. It also loads built-in persistent weapon data: equipped variants, loadout order, and unlocked status.
 
 The method returns an array of all loaded weapons.
-### `idToWeapon(string bundleName, string weaponId)`
+#### `idToWeapon(string bundleName, string weaponId)`
 This method searches the internal registry for a weapon with the id `weaponId` under the key `bundleName`, returning it on a success. Otherwise, it returns `null`.
-### `SetWeaponUnlock(string bundleName, string weaponId, bool state)` or `SetWeaponUnlock(Weapon weapon, bool state)`
+#### `SetWeaponUnlock(string bundleName, string weaponId, bool state)` or `SetWeaponUnlock(Weapon weapon, bool state)`
 This method either locks or unlocks a weapon from the player and terminal, returning `true` on a success.
+
+# Extensions
+ULTRAKIT provides a number of object extensions and standalone utility methods.
+## Asset Loader
+#### `LoadAsset(string filePath, string name)`
+Loads and returns an asset of `name` from an asset bundle at path `filePath`.
+#### `LoadAllAssets(string filePath)`
+Loads and returns all assets in an asset bundle at path `filePath`.
+#### `LoadAssets(string filePath, string[] names)`
+Loads and returns assets with names `names` in an asset bundle at path `filePath`.
+#### `LoadAssetAsync(string filePath, string name)`
+Returns an AssetBundleRequest for asset of name `name` in an asset bundle at path `filePath`.
+#### `LoadAllAssetsAsync(string filePath)`
+Returns an AssetBundleRequest for all assets in an asset bundle at path `filePath`.
+#### `LoadAssetsAsync(string filePath, string[] names)`
+Returns an array of AssetBundleRequests for assets with names `names` in an asset bundle at path `filePath`.
+#### `GetAll<T>(object[] allAssets)`
+Returns all objects in the array `allAssets` whose type match T.
+## Reflection Extensions
+####
