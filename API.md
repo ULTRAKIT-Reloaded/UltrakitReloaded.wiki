@@ -14,6 +14,8 @@ The Weapon loader is located under the namespace `ULTRAKIT.Loader`. It provides 
 This method loads all Weapon objects contained inside the provided AssetBundle. It also loads built-in persistent weapon data: equipped variants, loadout order, and unlocked status.
 
 The method returns an array of all loaded weapons.
+#### `UnloadWeapons(string bundleName)`
+This method removes all weapons from bundle `bundleName` from the registry and unloads the asset bundle.
 #### `idToWeapon(string bundleName, string weaponId)`
 This method searches the internal registry for a weapon with the id `weaponId` under the key `bundleName`, returning it on a success. Otherwise, it returns `null`.
 #### `SetWeaponUnlock(string bundleName, string weaponId, bool state)` or `SetWeaponUnlock(Weapon weapon, bool state)`
@@ -69,8 +71,8 @@ Returns a type protected internally in Assembly-CSharp.
 Extension to CheatsManager singleton. Outputs all registered cheat IDs to the debug console.
 #### `SetCheatState(this CheatsManager manager, string _id, bool _state)`
 Extension to CheatsManager singleton. Sets and updates the active state of cheat `_id`. Returns `true` on a success.
-#### `GetCheatState(this CheatsManager manager, string _id)`
-Extension to CheatsManager singleton. Returns the active state of cheat `_id`.
+#### `CheatsManagerPatch.CheatStateChanged`
+Event patched into CheatsManager that is called any time a cheat is enabled or disabled.
 ### GunSetter
 #### `RefreshWeapons(this GunSetter gs)`
 Extension to GunSetter singleton. Resets weapons while retaining equipped weapon.
