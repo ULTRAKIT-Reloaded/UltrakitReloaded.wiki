@@ -27,7 +27,7 @@ The `Unlocked` field is enabled by default. If disabled, the weapon will not be 
 
 # Creating a Variant Prefab
 ## Setting up the Camera
-To preview how the variant will look in-game, set the Main Camera's position to `0, 0, 0`, change the FOV Axis to vertical, and change the FOV to 90.
+To preview how the variant will look in-game, set the Main Camera's position to `0, 0, 0`, change the FOV Axis to vertical, and change the FOV to 90. Make sure the game view is set to the same aspect ratio as your monitor (typically 16:9).
 
 Preview the weapon using the 'Game' view.
 ## Creating the Prefab
