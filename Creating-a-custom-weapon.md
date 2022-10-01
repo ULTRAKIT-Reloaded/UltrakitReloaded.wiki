@@ -49,3 +49,5 @@ Your weapon now has code! As long as both ULTRAKIT and your addon are loaded in 
 
 ## Notes
 Prefabs created in this asset bundle can still be accessed in your own code even if they aren't a weapon loaded through ULTRAKIT. This means you could use it to instantiate persistent objects, projectiles, or anything else!
+
+***For a reference, a basic mod, asset bundle, and unity asset folder are available at https://github.com/PetersonE1/UltrakitTestMod***
