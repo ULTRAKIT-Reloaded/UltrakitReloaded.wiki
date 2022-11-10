@@ -65,6 +65,8 @@ Extension to arrays. Returns the index of the first found object `obj` on succes
 Extension to arrays. Returns the indexes of all instances of object `obj` found on success, otherwise returns an empty array.
 #### `GetInternalType(string _input)`
 Returns a type protected internally in Assembly-CSharp.
+#### `RenderObject(GameObject obj, Layermask layer)`
+Reapplies object materials to properly render an instantiated object, because of weird jank.
 ## Object Extensions
 ### CheatsManager
 #### `PrintCheatIDs(this CheatsManager manager)`
