@@ -43,4 +43,6 @@ Drag the prefab into the `obj` field of the Hat object to create the first varia
 ## Notes
 When using Blender to model, align the object to keep Y+ up, Z+ forward, and apply all transforms. Create an empty at the origin to hold all the hat pieces. Export to .fbx, set Path Mode to "Copy", and select "Embed Textures" righty next to it.
 
+Hats do not light properly, so make sure to set your materials to `Unlit`
+
 If making custom weapons as well, hats can be loaded using the same asset bundle.
