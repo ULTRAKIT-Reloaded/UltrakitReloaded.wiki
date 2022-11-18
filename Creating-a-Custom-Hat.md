@@ -31,6 +31,8 @@ The `scale_offset` field allows you to adjust a scale offset off the base model 
 ### enemyType
 The `enemyType` field determines which enemy type this Hat object is assigned to.
 
+#### Tip: Use UnityExplorer to adjust the hat in-game on a specific enemy to determine the offsets quickly and easily.
+
 ## Creating a Prefab
 ### Importing the model
 Import a model file by copying it into the assets folder or dragging and dropping it into the assets window. In the import settings, under Materials, select "Extract Textures" and "Extract Materials" as needed to import embedded textures/materials. Under Model, you can adjust the scale factor, or adjust it directly on the created object.
