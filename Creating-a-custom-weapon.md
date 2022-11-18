@@ -2,10 +2,12 @@
 To create a custom weapon, you must first create a Unity project to create it in.
 1. Create a new Unity 2019.4 project.
 2. Create a folder called Assemblies in the Assets folder of the project or directly through the assets window.
-3. From the ULTRAKIT.zip file, copy ULTRAKIT.Data.dll and ULTRAKIT.Editor.dll into the folder or drag and drop them into the assets window.
-4. Create another folder that will contain all of the assets used in your addon.
-5. Click on this folder and at the bottom right, click the AssetBundle dropdown. Create a new asset bundle for your mod content.
-6. Inside the new asset folder, right click and select `ULTRAKIT > New_AssetBundle_Data`. This will be used to export your assets into an asset bundle.
+3. From `[Your ULTRAKILL Directory]\ULTRAKILL_Data\Managed` copy Assembly-CSharp.dll into the folder or drag and drop it into the assets window.
+4. From the ULTRAKIT.zip file, copy ULTRAKIT.Data.dll and ULTRAKIT.Editor.dll into the folder or drag and drop them into the assets window.
+5. At the top of the assembly info, under the 'General' header, uncheck the box 'Validate References' and hit Apply under 'Platform settings' for Assembly-CSharp.dll and ULTRAKIT.Data.dll.
+6. Create another folder that will contain all of the assets used in your addon.
+7. Click on this folder and at the bottom right, click the AssetBundle dropdown. Create a new asset bundle for your mod content.
+8. Inside the new asset folder, right click and select `ULTRAKIT > New_AssetBundle_Data`. This will be used to export your assets into an asset bundle.
 The project is now ready to start creating custom weapons! The asset bundle you create will be loaded by your addon, providing access to any of the assets stored inside. The asset bundle can be passed to ULTRAKIT using `ULTRAKIT.Loader.WeaponLoader.LoadWeapons(assetBundle)` to register custom weapons.
 
 ***IMPORTANT: Make sure the asset bundle name is unique to prevent conflicts! This will act as the unique key to your assets.***
