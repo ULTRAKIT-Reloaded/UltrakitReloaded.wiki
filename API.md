@@ -21,6 +21,12 @@ This method searches the internal registry for a weapon with the id `weaponId` u
 #### `SetWeaponUnlock(string bundleName, string weaponId, bool state)` or `SetWeaponUnlock(Weapon weapon, bool state)`
 This method either locks or unlocks a weapon from the player and terminal, returning `true` on a success.
 
+# Hat Loader
+#### `LoadHats(AssetBundle bundle)`
+This method loads and registers all Hat objects and HatRegistry objects contained within the provided AssetBundle.
+#### `SetAllActive(string hatID, bool active)`
+Sets the given hat's active state on all HatsManager instances.
+
 # Extensions
 ULTRAKIT provides a number of object extensions and standalone utility methods.
 ## Asset Loader
@@ -81,3 +87,7 @@ Extension to GunSetter singleton. Resets weapons while retaining equipped weapon
 ## Object Classes
 ### Cheat.cs
 Provides an initializable class for interacting with the ICheat interface to create a custom cheat. Alternatively, a custom class can be made using the ICheat interface directly.
+### HatsManager.cs
+Automatically added to any SeasonalHats instances, providing the ability to manage hats, including vanilla hats.
+#### `SetHatActive(string hatID, bool active)`
+Enables/disables the specified hat.
