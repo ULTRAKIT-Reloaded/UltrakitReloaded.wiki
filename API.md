@@ -73,6 +73,8 @@ Extension to arrays. Returns the indexes of all instances of object `obj` found 
 Returns a type protected internally in Assembly-CSharp.
 #### `RenderObject(GameObject obj, Layermask layer)`
 Reapplies object materials to properly render an instantiated object, because of weird jank.
+#### `RemoveRange(this List<T> list, T[] range)` or `RemoveRange(this List<T> list, List<T> range)`
+Extension to lists. Removes an array or list of objects from a list, effectively the reverse of `AddRange()`.
 ## Object Extensions
 ### CheatsManager
 #### `PrintCheatIDs(this CheatsManager manager)`
