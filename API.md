@@ -8,6 +8,7 @@ While this guide will not provide an extensive list of Unity's functions, which 
 * `LateUpdate()` is called every frame after `Update()`.
 * `OnEnable()` is called when the script is enabled and active.
 * `OnDisable()` is called when the script is disabled or its game object is destroyed.
+
 # Weapon Loader
 The Weapon loader is located under the namespace `ULTRAKIT.Loader`. It provides the means to register and modify weapons.
 #### `LoadWeapons(AssetBundle bundle)`
@@ -22,10 +23,16 @@ This method searches the internal registry for a weapon with the id `weaponId` u
 This method either locks or unlocks a weapon from the player and terminal, returning `true` on a success.
 
 # Hat Loader
+The Hat loader is located under the namespace `ULTRAKIT.Loader`. It provides the means to register and manage hats.
 #### `LoadHats(AssetBundle bundle)`
 This method loads and registers all Hat objects and HatRegistry objects contained within the provided AssetBundle.
 #### `SetAllActive(string hatID, bool active)`
 Sets the given hat's active state on all HatsManager instances.
+
+# Buff Loader
+The Buff loader is located under the namespace `ULTRAKIT.Loader`. It provides the means to register custom enemy buffs.
+#### `RegisterBuff(IBuff buff)`
+This method registers a custom buff to the game.
 
 # Extensions
 ULTRAKIT provides a number of object extensions and standalone utility methods.
@@ -88,8 +95,14 @@ Event patched into CheatsManager that is called any time a cheat is enabled or d
 Extension to GunSetter singleton. Resets weapons while retaining equipped weapon.
 ## Object Classes
 ### Cheat.cs
-Provides an initializable class for interacting with the ICheat interface to create a custom cheat. Alternatively, a custom class can be made using the ICheat interface directly.
+Provides an initializeable class for interacting with the ICheat interface to create a custom cheat. Alternatively, a custom class can be made using the ICheat interface directly.
+### Buff.cs
+Provides an initializeable class for interacting with the IBuff interface to create a custom buff. Otherwise inheriting the IBuff interface is currently non-functional. 
 ### HatsManager.cs
 Automatically added to any SeasonalHats instances, providing the ability to manage hats, including vanilla hats.
 #### `SetHatActive(string hatID, bool active)`
 Enables/disables the specified hat.
+### BuffsManager.cs
+Automatically added to any EnemyIdentifier instances, providing the ability to manage buffs.
+#### `SetBuffState(string id, bool active)`
+Enables/disables the specified buff.
