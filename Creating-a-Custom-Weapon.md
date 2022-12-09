@@ -3,7 +3,7 @@ To create a custom weapon, you must first create a Unity project to create it in
 1. Create a new Unity 2019.4 project.
 2. Create a folder called Assemblies in the Assets folder of the project or directly through the assets window.
 3. From the ULTRAKIT.zip file, copy ULTRAKIT.Data.dll and ULTRAKIT.Editor.dll into the folder or drag and drop them into the assets window.
-4. At the top of the assembly info, under the 'General' header, uncheck the box 'Validate References' and hit Apply under 'Platform settings' for ULTRAKIT.Data.dll.
+4. At the top of the assembly info, under the 'General' header, uncheck the box 'Validate References' and hit Apply under 'Platform settings' for ULTRAKIT.Data.dll. You may get an error along the lines of `Unloading broken assembly`. This is caused by the UKPlugin class not being present in the project and will not cause any problems loading the mod. Unchecking `Auto Reference` will remove the error.
 5. Create another folder that will contain all of the assets used in your addon.
 6. Click on this folder and at the bottom right, click the AssetBundle dropdown. Create a new asset bundle for your mod content.
 7. Inside the new asset folder, right click and select `ULTRAKIT > New_AssetBundle_Data`. This will be used to export your assets into an asset bundle.
