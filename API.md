@@ -80,8 +80,10 @@ Extension to arrays. Returns the indexes of all instances of object `obj` found 
 Returns a type protected internally in Assembly-CSharp.
 #### `RenderObject(GameObject obj, Layermask layer)`
 Reapplies object materials to properly render an instantiated object, because of weird jank.
-#### `RemoveRange(this List<T> list, T[] range)` or `RemoveRange(this List<T> list, List<T> range)`
+#### `RemoveRange<T>(this List<T> list, T[] range)` or `RemoveRange<T>(this List<T> list, List<T> range)`
 Extension to lists. Removes an array or list of objects from a list, effectively the reverse of `AddRange()`.
+#### `ReplaceOrAddTo<T>(this List<T> list, T item, int index) where T : new()`
+Extension to lists. Sets an index in the list, padding with new objects if necessary to reach it.
 ## Object Extensions
 ### CheatsManager
 #### `PrintCheatIDs(this CheatsManager manager)`
@@ -106,3 +108,6 @@ Enables/disables the specified hat.
 Automatically added to any EnemyIdentifier instances, providing the ability to manage buffs.
 #### `SetBuffState(string id, bool active)`
 Enables/disables the specified buff.
+## Monobehaviours
+### public class RenderFixer : MonoBehaviour
+Calls PeterExtensions.RenderObject() on the object it is placed on at Start() using the public field `LayerName`. Set using `[object].AddComponent<RenderFixer>().LayerName = [LayerName];`
