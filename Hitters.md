@@ -1,6 +1,7 @@
 ## Hitters
 ```
 revolver                   - Any revolver shot, including beam
+coin                       - Fistfull of Dollar
 shotgun                    - Shotgun pellets
 shotgunzone                - Pump shotgun overcharge
 explosion                  - Any explosion
