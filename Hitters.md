@@ -22,7 +22,7 @@ cannonball                 - Parried Insurrectionist attack
 
 enemy
 -----
-Insurrectionist slam, sentry beam, malicious face beam (including chargeback), cerberus attacks, idol detonation, virtue beam (once), virtue explosion, Very Cancerous Rodent projectiles, flesh prison attacks, Minos Prime attacks, black hole, V2 attacks (except Nail), Leviathan projectiles, Hideous Mass attacks, Ferryman attacks (including lightning), chargebacked lightning
+Insurrectionist slam, sentry beam, malicious face beam (including chargeback), cerberus attacks, idol detonation, virtue beam (once), virtue explosion, Very Cancerous Rodent projectiles, flesh prison attacks, Minos Prime attacks, black hole, V2 attacks (except Nail), Leviathan projectiles, Hideous Mass attacks, Ferryman attacks (including lightning), chargebacked lightning, Gabriel attacks (except when parried)
 ```
 
 ## HitterWeapons
