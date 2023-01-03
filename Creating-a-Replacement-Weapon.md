@@ -1,6 +1,6 @@
 # First Steps
 The process to create a replacement weapon is much the same as creating a standard custom weapon, and most of the steps still apply. However, there are some key differences:
-1. Instead of selecting `ULTRAKIT > New_Weapon`, select `ULTRAKIT > New_Replacement_Weapon`.
+1. Instead of selecting `ULTRAKIT > New_Weapon`, select `ULTRAKIT > New Replacement Weapon`.
 2. The properties on the replacement weapon are different than on a standard custom weapon.
 
 ### Prefab
