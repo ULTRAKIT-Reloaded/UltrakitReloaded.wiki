@@ -6,13 +6,13 @@ To create a custom weapon, you must first create a Unity project to create it in
 4. At the top of the assembly info, under the 'General' header, uncheck the box 'Validate References' and hit Apply under 'Platform settings' for ULTRAKIT.Data.dll. You may get an error along the lines of `Unloading broken assembly`. This is caused by the UKPlugin class not being present in the project and will not cause any problems loading the mod. Unchecking `Auto Reference` will remove the error.
 5. Create another folder that will contain all of the assets used in your addon.
 6. Click on this folder and at the bottom right, click the AssetBundle dropdown. Create a new asset bundle for your mod content.
-7. Inside the new asset folder, right click and select `ULTRAKIT > New_AssetBundle_Data`. This will be used to export your assets into an asset bundle.
+7. Inside the new asset folder, right click and select `ULTRAKIT > Exporter`. This will be used to export your assets into an asset bundle.
 The project is now ready to start creating custom weapons! The asset bundle you create will be loaded by your addon, providing access to any of the assets stored inside. The asset bundle can be passed to ULTRAKIT using `ULTRAKIT.Loader.WeaponLoader.LoadWeapons(assetBundle)` to register custom weapons.
 
 ***IMPORTANT: Make sure the asset bundle name is unique to prevent conflicts! This will act as the unique key to your assets.***
 
 # Creating a weapon
-To create a custom weapon, right click inside your new assets folder and select `ULTRAKIT > New_Weapon`. This creates the Weapon object that ULTRAKIT will load into the game.
+To create a custom weapon, right click inside your new assets folder and select `ULTRAKIT > New Weapon`. This creates the Weapon object that ULTRAKIT will load into the game.
 ### id
 The `id` field provides a unique identifier for your weapon that will be used to automatically store persistent data and to access it from the registry. This field only needs to be unique to your own mod, other mods will not interfere.
 ### Names
